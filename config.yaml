@@ -1,0 +1,16 @@
+---
+window:
+  width: 250
+  height: 110
+  position_x: 100
+  position_y: 100
+colors:
+  title_color: '#00FFCC'
+  stats_color: '#FFFFFF'
+font:
+  family: Monospace
+  size: 12
+monitoring:
+  show_cpu_temp: true
+  show_gpu: true
+  gpu_type: nvidia
